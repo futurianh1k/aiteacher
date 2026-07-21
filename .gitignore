@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Backend runtime data
+backend/data/app.db
+backend/data/storage/*
+backend/data/exports/*
+!backend/data/storage/.gitkeep
+!backend/data/exports/.gitkeep
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors / OS
+.DS_Store
+*.swp
